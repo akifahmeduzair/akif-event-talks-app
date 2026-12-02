@@ -1,7 +1,16 @@
 {
   "status": "success",
-  "last_fetched": 1796132923.216727,
+  "last_fetched": 1796222871.3504333,
   "updates": [
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_01_2026_0",
+      "date": "December 01, 2026",
+      "updated": "2026-12-01T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_01_2026",
+      "type": "Feature",
+      "html": "\n<p>You can now use Google Drive objects with\n<a href=\"https://docs.cloud.google.com/bigquery/docs/work-with-objectref#create-objectref-drive\"><code>ObjectRef</code> values</a>\nand the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/objectref_functions#objlist\"><code>OBJ.LIST</code></a>,\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/objectref_functions#objmake_ref\"><code>OBJ.MAKE_REF</code></a>,\nand\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/objectref_functions#objfetch_metadata\"><code>OBJ.FETCH_METADATA</code></a>\nfunctions to discover and analyze unstructured data that's stored in Google Drive.\nYou can pass Google Drive <code>ObjectRef</code> values directly into BigQuery\n<a href=\"https://docs.cloud.google.com/bigquery/docs/analyze-multimodal-data#generative_ai_functions\">generative AI functions</a>\nfor multimodal analysis using your Google Account user credentials.</p>\n<p>This feature is in\n<a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a> and requires\nallowlisting. To request access for your project, send an email to\n<a href=\"mailto:bq-objectref-feedback@google.com\">bq-objectref-feedback@google.com</a>\nwith your project ID.</p>",
+      "text": "You can now use Google Drive objects with ObjectRef values and the OBJ.LIST, OBJ.MAKE_REF, and OBJ.FETCH_METADATA functions to discover and analyze unstructured data that's stored in Google Drive. You can pass Google Drive ObjectRef values directly into BigQuery generative AI functions for multimodal analysis using your Google Account user credentials. This feature is in Preview and requires allowlisting. To request access for your project, send an email to bq-objectref-feedback@google.com with your project ID."
+    },
     {
       "id": "tag_google.com,2016_bigquery-release-notes_November_25_2026_0",
       "date": "November 25, 2026",
@@ -667,42 +676,6 @@
       "type": "Feature",
       "html": "\n<p>BigQuery pipelines provides support for automated metadata enrichment\nand Knowledge Catalog data quality scorecard integration. In addition, the\nData Engineering Agent can proactively generate semantic metadata for your\npipeline assets. For more information, see\n<a href=\"https://docs.cloud.google.com/bigquery/docs/manage-pipelines#metadata-scorecard\">Metadata enrichment and data quality scorecard integration</a>.\nThese features are\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.</p>",
       "text": "BigQuery pipelines provides support for automated metadata enrichment and Knowledge Catalog data quality scorecard integration. In addition, the Data Engineering Agent can proactively generate semantic metadata for your pipeline assets. For more information, see Metadata enrichment and data quality scorecard integration. These features are generally available."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_September_30_2026_0",
-      "date": "September 30, 2026",
-      "updated": "2026-09-30T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#September_30_2026",
-      "type": "Feature",
-      "html": "\n<p>The BigQuery <a href=\"https://docs.cloud.google.com/bigquery/docs/security-center-overview\">Security center</a> is now\navailable in the Google Cloud console. You can use the Security center to\nanalyze your data security profile, create and manage row- and column-level\nsecurity policies, and configure and manage data governance and policy tags.\nThis feature is <a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>\n",
-      "text": "The BigQuery Security center is now available in the Google Cloud console. You can use the Security center to analyze your data security profile, create and manage row- and column-level security policies, and configure and manage data governance and policy tags. This feature is generally available (GA)."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_September_30_2026_1",
-      "date": "September 30, 2026",
-      "updated": "2026-09-30T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#September_30_2026",
-      "type": "Feature",
-      "html": "\n<p>BigQuery jobs explorer layout and filtering improvements, including status\ncounts in the filter bar, <a href=\"https://docs.cloud.google.com/bigquery/docs/admin-jobs-explorer#group-jobs\">resource grouping</a>, and <a href=\"https://docs.cloud.google.com/bigquery/docs/admin-jobs-explorer#view-metric-chart\">timeline metric charts</a>,\nare <a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a> (GA).</p>\n",
-      "text": "BigQuery jobs explorer layout and filtering improvements, including status counts in the filter bar, resource grouping, and timeline metric charts, are generally available (GA)."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_September_30_2026_2",
-      "date": "September 30, 2026",
-      "updated": "2026-09-30T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#September_30_2026",
-      "type": "Feature",
-      "html": "\n<p>You can now use the <a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/objectref_functions#objlist\"><code>OBJ.LIST</code> function</a>\nto perform spontaneous discovery and analysis of unstructured data. The\n<code>OBJ.LIST</code> function returns a table of metadata and <code>ObjectRef</code> values for\nfiles stored in Cloud Storage, and does not require you to create a persistent\nobject table.</p>\n<p>This feature is <a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>\n",
-      "text": "You can now use the OBJ.LIST function to perform spontaneous discovery and analysis of unstructured data. The OBJ.LIST function returns a table of metadata and ObjectRef values for files stored in Cloud Storage, and does not require you to create a persistent object table. This feature is generally available (GA)."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_September_30_2026_3",
-      "date": "September 30, 2026",
-      "updated": "2026-09-30T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#September_30_2026",
-      "type": "Feature",
-      "html": "\n<p>You can now view the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/query-plan-explanation#dml_steps\"><code>UPDATE</code>, <code>DELETE</code>, <code>MERGE</code></a>,\nand\n<a href=\"https://docs.cloud.google.com/bigquery/docs/query-plan-explanation#export_step\"><code>EXPORT</code></a>\nexecution steps in your query plans.</p>",
-      "text": "You can now view the UPDATE, DELETE, MERGE, and EXPORT execution steps in your query plans."
     }
   ]
 }
