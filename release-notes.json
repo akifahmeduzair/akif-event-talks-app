@@ -1,7 +1,25 @@
 {
   "status": "success",
-  "last_fetched": 1796222871.3504333,
+  "last_fetched": 1796325269.598784,
   "updates": [
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_03_2026_0",
+      "date": "December 03, 2026",
+      "updated": "2026-12-03T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_03_2026",
+      "type": "Feature",
+      "html": "\n<p>The BigQuery Migration Service interactive SQL translator provides\n<a href=\"https://docs.cloud.google.com/bigquery/docs/interactive-sql-translator#optimize-translated-queries\">query optimization suggestions</a>\nin the Google Cloud console to help reduce slot consumption and bytes scanned.\nThis feature is in\n<a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>.</p>",
+      "text": "The BigQuery Migration Service interactive SQL translator provides query optimization suggestions in the Google Cloud console to help reduce slot consumption and bytes scanned. This feature is in Preview."
+    },
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_02_2026_0",
+      "date": "December 02, 2026",
+      "updated": "2026-12-02T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_02_2026",
+      "type": "Feature",
+      "html": "\n<p>You can view the data products that a Delta Sharing connection catalog has\npublished to SAP Business Data Cloud (BDC), and unpublish them, in the Google\nCloud console or with the <code>gcloud biglake data-product-sharing unpublish</code>\ncommand. Unpublishing deletes the share in SAP BDC and revokes SAP BDC's access\nto the shared Apache Iceberg tables. This feature is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>\n<p>For more information, see <a href=\"https://docs.cloud.google.com/lakehouse/docs/publish-data-to-sap-bdc#unpublish\">View and unpublish data\nproducts</a>.</p>",
+      "text": "You can view the data products that a Delta Sharing connection catalog has published to SAP Business Data Cloud (BDC), and unpublish them, in the Google Cloud console or with the gcloud biglake data-product-sharing unpublish command. Unpublishing deletes the share in SAP BDC and revokes SAP BDC's access to the shared Apache Iceberg tables. This feature is generally available (GA). For more information, see View and unpublish data products."
+    },
     {
       "id": "tag_google.com,2016_bigquery-release-notes_December_01_2026_0",
       "date": "December 01, 2026",
@@ -181,6 +199,15 @@
       "type": "Feature",
       "html": "\n<p>You can now use the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-rank\"><code>AI.RANK</code> function</a>\nto reorder the rows of a table by how\nwell the text in a specified column answers a search query. This function is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
       "text": "You can now use the AI.RANK function to reorder the rows of a table by how well the text in a specified column answers a search query. This function is generally available (GA)."
+    },
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_November_16_2026_0",
+      "date": "November 16, 2026",
+      "updated": "2026-11-16T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_16_2026",
+      "type": "Feature",
+      "html": "\n<p>You can create, manage, and query\n<a href=\"https://docs.cloud.google.com/lakehouse/docs/manage-views\">Apache Iceberg views</a> in the Lakehouse runtime\ncatalog from Iceberg-compatible open source engines such as Apache Spark and\nTrino through the Apache Iceberg REST catalog endpoint\n(<a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>). Iceberg\nviews are open, non-materialized logical tables defined by SQL that you can use\nto build modular SQL pipelines and expose curated projections over Apache\nIceberg tables.</p>",
+      "text": "You can create, manage, and query Apache Iceberg views in the Lakehouse runtime catalog from Iceberg-compatible open source engines such as Apache Spark and Trino through the Apache Iceberg REST catalog endpoint (Preview). Iceberg views are open, non-materialized logical tables defined by SQL that you can use to build modular SQL pipelines and expose curated projections over Apache Iceberg tables."
     },
     {
       "id": "tag_google.com,2016_bigquery-release-notes_November_13_2026_0",
@@ -613,69 +640,6 @@
       "type": "Feature",
       "html": "\n<p><a href=\"https://docs.cloud.google.com/bigquery/docs/conversational-analytics#bigquery-ml-support\">Conversational analytics in BigQuery</a>\nnow supports the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-causal-effect\"><code>AI.CAUSAL_EFFECT</code> function</a>\nto quantify the impact of specific interventions on time series data.\nThis feature is in\n<a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>.</p>",
       "text": "Conversational analytics in BigQuery now supports the AI.CAUSAL_EFFECT function to quantify the impact of specific interventions on time series data. This feature is in Preview."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_05_2026_0",
-      "date": "October 05, 2026",
-      "updated": "2026-10-05T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_05_2026",
-      "type": "Feature",
-      "html": "\n<p><a href=\"https://docs.cloud.google.com/bigquery/docs/iceberg-external-tables\">Iceberg external tables</a> and\n<a href=\"https://docs.cloud.google.com/bigquery/docs/iceberg-tables\">Iceberg managed tables</a> now support\n<a href=\"https://docs.cloud.google.com/bigquery/docs/schemas#flexible-column-names\">flexible column names</a> by default. This\nfeature is <a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a> (GA).</p>\n",
-      "text": "Iceberg external tables and Iceberg managed tables now support flexible column names by default. This feature is generally available (GA)."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_05_2026_1",
-      "date": "October 05, 2026",
-      "updated": "2026-10-05T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_05_2026",
-      "type": "Feature",
-      "html": "\n<p>The <code>gemini-embedding-2</code> model works well for embedding long strings, including\nmultilingual and unstructured data. It supports a mix of text, images, audio,\nvideo, and PDF files. You can use this model in the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-embed\"><code>AI.EMBED</code></a>,\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-similarity\"><code>AI.SIMILARITY</code></a>,\nand\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-generate-embedding\"><code>AI.GENERATE_EMBEDDING</code></a>\nfunctions. This model is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.</p>",
-      "text": "The gemini-embedding-2 model works well for embedding long strings, including multilingual and unstructured data. It supports a mix of text, images, audio, video, and PDF files. You can use this model in the AI.EMBED, AI.SIMILARITY, and AI.GENERATE_EMBEDDING functions. This model is generally available."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_02_2026_0",
-      "date": "October 02, 2026",
-      "updated": "2026-10-02T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_02_2026",
-      "type": "Feature",
-      "html": "\n<p>The <a href=\"https://docs.cloud.google.com/bigquery/docs/reference/libraries\">Rust SDK for BigQuery</a> is now\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>\n",
-      "text": "The Rust SDK for BigQuery is now generally available (GA)."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_02_2026_1",
-      "date": "October 02, 2026",
-      "updated": "2026-10-02T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_02_2026",
-      "type": "Feature",
-      "html": "\n<p>The <a href=\"https://docs.cloud.google.com/gemini/data-agents/data-engineering-agent/agent-overview\">Data Engineering\nAgent</a> now supports\nthe <code>gemini-3.7-flash</code> model for the <code>us</code>, <code>eu</code>, and <code>global</code> multi-regional\nendpoints.</p>",
-      "text": "The Data Engineering Agent now supports the gemini-3.7-flash model for the us, eu, and global multi-regional endpoints."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_01_2026_0",
-      "date": "October 01, 2026",
-      "updated": "2026-10-01T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_01_2026",
-      "type": "Change",
-      "html": "\n<p>An updated version of the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/odbc-jdbc-drivers#current_jdbc_driver\">Simba JDBC driver for BigQuery</a>\nis now available.</p>\n",
-      "text": "An updated version of the Simba JDBC driver for BigQuery is now available."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_01_2026_1",
-      "date": "October 01, 2026",
-      "updated": "2026-10-01T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_01_2026",
-      "type": "Feature",
-      "html": "\n<p><a href=\"https://docs.cloud.google.com/bigquery/docs/graph-chat\">Chatting with graphs</a> in\n<a href=\"https://docs.cloud.google.com/bigquery/docs/conversational-analytics#graphs\">conversational analytics</a>\nis now\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.\nYou can use a combination of multiple graphs, tables, views, and UDFs as data\nsources.</p>\n",
-      "text": "Chatting with graphs in conversational analytics is now generally available. You can use a combination of multiple graphs, tables, views, and UDFs as data sources."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_01_2026_2",
-      "date": "October 01, 2026",
-      "updated": "2026-10-01T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_01_2026",
-      "type": "Feature",
-      "html": "\n<p>BigQuery pipelines provides support for automated metadata enrichment\nand Knowledge Catalog data quality scorecard integration. In addition, the\nData Engineering Agent can proactively generate semantic metadata for your\npipeline assets. For more information, see\n<a href=\"https://docs.cloud.google.com/bigquery/docs/manage-pipelines#metadata-scorecard\">Metadata enrichment and data quality scorecard integration</a>.\nThese features are\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.</p>",
-      "text": "BigQuery pipelines provides support for automated metadata enrichment and Knowledge Catalog data quality scorecard integration. In addition, the Data Engineering Agent can proactively generate semantic metadata for your pipeline assets. For more information, see Metadata enrichment and data quality scorecard integration. These features are generally available."
     }
   ]
 }
