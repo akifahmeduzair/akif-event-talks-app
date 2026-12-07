@@ -1,7 +1,16 @@
 {
   "status": "success",
-  "last_fetched": 1796622542.01758,
+  "last_fetched": 1796667173.5993032,
   "updates": [
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_07_2026_0",
+      "date": "December 07, 2026",
+      "updated": "2026-12-07T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_07_2026",
+      "type": "Security",
+      "html": "\n<p>A Path Traversal vulnerability in Git branch handling was discovered and fixed\nin BigQuery Studio, Colab Enterprise, and Dataform. For more information, see\nthe <a href=\"https://docs.cloud.google.com/bigquery/docs/security-bulletins#gcp-2026-092\">GCP-2026-092</a> security\nbulletin.</p>",
+      "text": "A Path Traversal vulnerability in Git branch handling was discovered and fixed in BigQuery Studio, Colab Enterprise, and Dataform. For more information, see the GCP-2026-092 security bulletin."
+    },
     {
       "id": "tag_google.com,2016_bigquery-release-notes_December_03_2026_0",
       "date": "December 03, 2026",
@@ -631,15 +640,6 @@
       "type": "Feature",
       "html": "\n<p>BigQuery offers <a href=\"https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/\"><code>TimesFM 3.0</code></a>,\na built-in time series forecasting model that implements Google Research's open\nsource TimesFM model. You can use <code>TimesFM 3.0</code> with the following functions:</p>\n<ul>\n<li>Use\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-forecast\"><code>AI.FORECAST</code></a>\nto perform time series forecasting. In addition to univariate forecasting,\nyou can now perform multivariate forecasting that predicts values for\nmultiple time series based on historical values and additional covariates.</li>\n<li>Use\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-evaluate\"><code>AI.EVALUATE</code></a>\nto perform univariate time series evaluation.</li>\n<li>Use\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-detect-anomalies\"><code>AI.DETECT_ANOMALIES</code></a>\nto perform univariate time series anomaly detection.</li>\n</ul>\n<p><a href=\"https://docs.cloud.google.com/bigquery/docs/conversational-analytics#bigquery-ml-support\">Conversational analytics in BigQuery</a>\nalso supports using <code>TimesFM 3.0</code> with these functions.</p>\n<p>To try using the <code>TimesFM 3.0</code> model for multivariate forecasting with the\n<code>AI.FORECAST</code> function, see\n<a href=\"https://docs.cloud.google.com/bigquery/docs/timesfm-multivariate-single-time-series-forecasting-tutorial\">Forecast a single time series with a TimesFM multivariate model</a>\nand\n<a href=\"https://docs.cloud.google.com/bigquery/docs/timesfm-multivariate-multi-time-series-forecasting-tutorial\">Forecast multiple time series with a TimesFM multivariate model</a>.</p>\n<p>The <code>TimesFM 3.0</code> model is in <a href=\"https://cloud.google.com/products/#product-launch-stages\">Preview</a>.</p>",
       "text": "BigQuery offers TimesFM 3.0, a built-in time series forecasting model that implements Google Research's open source TimesFM model. You can use TimesFM 3.0 with the following functions: Use AI.FORECAST to perform time series forecasting. In addition to univariate forecasting, you can now perform multivariate forecasting that predicts values for multiple time series based on historical values and additional covariates. Use AI.EVALUATE to perform univariate time series evaluation. Use AI.DETECT_ANOMALIES to perform univariate time series anomaly detection. Conversational analytics in BigQuery also supports using TimesFM 3.0 with these functions. To try using the TimesFM 3.0 model for multivariate forecasting with the AI.FORECAST function, see Forecast a single time series with a TimesFM multivariate model and Forecast multiple time series with a TimesFM multivariate model. The TimesFM 3.0 model is in Preview."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_06_2026_0",
-      "date": "October 06, 2026",
-      "updated": "2026-10-06T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_06_2026",
-      "type": "Feature",
-      "html": "\n<p><a href=\"https://docs.cloud.google.com/bigquery/docs/conversational-analytics#bigquery-ml-support\">Conversational analytics in BigQuery</a>\nnow supports the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-causal-effect\"><code>AI.CAUSAL_EFFECT</code> function</a>\nto quantify the impact of specific interventions on time series data.\nThis feature is in\n<a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>.</p>",
-      "text": "Conversational analytics in BigQuery now supports the AI.CAUSAL_EFFECT function to quantify the impact of specific interventions on time series data. This feature is in Preview."
     }
   ]
 }
