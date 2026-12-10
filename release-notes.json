@@ -1,7 +1,25 @@
 {
   "status": "success",
-  "last_fetched": 1796868674.970545,
+  "last_fetched": 1796939427.062756,
   "updates": [
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_10_2026_0",
+      "date": "December 10, 2026",
+      "updated": "2026-12-10T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_10_2026",
+      "type": "Feature",
+      "html": "\n<p>Apache Iceberg V3 tables managed by the Lakehouse runtime catalog support the\nbuilt-in <code>GEOGRAPHY</code> data type\n(<a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>).</p>\n<p>You can create, insert, query, update, delete, and evolve schemas for Iceberg V3\ntables with <code>GEOGRAPHY</code> columns with full read and write interoperability across\nBigQuery and open source engines like Apache Spark. For more\ninformation, see\n<a href=\"https://docs.cloud.google.com/lakehouse/docs/use-iceberg-v3-geography-datatype\">Use the geography data type in Iceberg V3 tables</a>.</p>\n",
+      "text": "Apache Iceberg V3 tables managed by the Lakehouse runtime catalog support the built-in GEOGRAPHY data type (Preview). You can create, insert, query, update, delete, and evolve schemas for Iceberg V3 tables with GEOGRAPHY columns with full read and write interoperability across BigQuery and open source engines like Apache Spark. For more information, see Use the geography data type in Iceberg V3 tables."
+    },
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_10_2026_1",
+      "date": "December 10, 2026",
+      "updated": "2026-12-10T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_10_2026",
+      "type": "Feature",
+      "html": "\n<p>BigQuery supports reading and writing <code>GEOGRAPHY</code> data in\nApache Iceberg V3 tables managed by the Lakehouse runtime catalog\n(<a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>). You can\nuse GoogleSQL geography functions, such as <code>ST_GEOGFROMTEXT</code>, <code>ST_DISTANCE</code>,\nand <code>ST_DWITHIN</code>, directly on <code>GEOGRAPHY</code> columns in these tables. For more\ninformation, see\n<a href=\"https://docs.cloud.google.com/lakehouse/docs/use-iceberg-v3-geography-datatype\">Use the geography data type in Iceberg V3 tables</a>.</p>",
+      "text": "BigQuery supports reading and writing GEOGRAPHY data in Apache Iceberg V3 tables managed by the Lakehouse runtime catalog (Preview). You can use GoogleSQL geography functions, such as ST_GEOGFROMTEXT, ST_DISTANCE, and ST_DWITHIN, directly on GEOGRAPHY columns in these tables. For more information, see Use the geography data type in Iceberg V3 tables."
+    },
     {
       "id": "tag_google.com,2016_bigquery-release-notes_December_09_2026_0",
       "date": "December 09, 2026",
@@ -649,24 +667,6 @@
       "type": "Feature",
       "html": "\n<p>Incremental data transfers for the BigQuery Data Transfer Service for\n<a href=\"https://docs.cloud.google.com/bigquery/docs/postgresql-transfer-intro#full-incremental-transfers\">PostgreSQL</a>\nand\n<a href=\"https://docs.cloud.google.com/bigquery/docs/servicenow-transfer#full_or_incremental_transfers\">ServiceNow</a>\nare now\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
       "text": "Incremental data transfers for the BigQuery Data Transfer Service for PostgreSQL and ServiceNow are now generally available (GA)."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_09_2026_0",
-      "date": "October 09, 2026",
-      "updated": "2026-10-09T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_09_2026",
-      "type": "Feature",
-      "html": "\n<p>The <a href=\"https://docs.cloud.google.com/gemini/data-agents/data-engineering-agent/agent-overview\">BigQuery Data Engineering Agent</a>\nis now available in the <code>asia-northeast1</code> (Tokyo) regional endpoint and supports\nthe gemini-3.5-flash model. For more information, see\n<a href=\"https://docs.cloud.google.com/bigquery/docs/gemini-locations#bigquery-data-engineering-agent\">Where Gemini in BigQuery processes your data</a>.</p>\n<p>This feature is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">Generally Available</a>\n(GA).</p>\n",
-      "text": "The BigQuery Data Engineering Agent is now available in the asia-northeast1 (Tokyo) regional endpoint and supports the gemini-3.5-flash model. For more information, see Where Gemini in BigQuery processes your data. This feature is Generally Available (GA)."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_09_2026_1",
-      "date": "October 09, 2026",
-      "updated": "2026-10-09T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_09_2026",
-      "type": "Feature",
-      "html": "\n<p>Lakehouse now supports change data capture (CDC)\ningestion from Delta Lake and Apache Iceberg tables\n(<a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>).</p>\n<p>You can now synchronize CDC transaction logs (inserts, updates, deletes) from\nDelta Lake and Apache Iceberg tables into Lakehouse\nApache Iceberg tables using Dataflow batch jobs (for Delta Lake)\nor batch and streaming jobs (for Apache Iceberg). For more information, see\n<a href=\"https://docs.cloud.google.com/lakehouse/docs/migrate-delta-lake-cdc\">Migrate Delta Lake CDC data into Lakehouse using\nDataflow</a> and\n<a href=\"https://docs.cloud.google.com/lakehouse/docs/migrate-iceberg-cdc\">Migrate Apache Iceberg CDC data into Lakehouse using\nDataflow</a>.</p>",
-      "text": "Lakehouse now supports change data capture (CDC) ingestion from Delta Lake and Apache Iceberg tables (Preview). You can now synchronize CDC transaction logs (inserts, updates, deletes) from Delta Lake and Apache Iceberg tables into Lakehouse Apache Iceberg tables using Dataflow batch jobs (for Delta Lake) or batch and streaming jobs (for Apache Iceberg). For more information, see Migrate Delta Lake CDC data into Lakehouse using Dataflow and Migrate Apache Iceberg CDC data into Lakehouse using Dataflow."
     }
   ]
 }
