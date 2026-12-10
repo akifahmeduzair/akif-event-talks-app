@@ -1,7 +1,43 @@
 {
   "status": "success",
-  "last_fetched": 1796807312.2392042,
+  "last_fetched": 1796868674.970545,
   "updates": [
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_09_2026_0",
+      "date": "December 09, 2026",
+      "updated": "2026-12-09T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_09_2026",
+      "type": "Feature",
+      "html": "\n<p>You can now use\n<a href=\"https://docs.cloud.google.com/bigquery/docs/continuous-query-stream-to-table-joins\">stream-to-table joins in continuous queries</a>\nto analyze data from live event streams against slowly changing dimension tables\nwithout building lookup caches or restarting queries when data changes.</p>\n<p>Additionally, you can now use the <code>UNION ALL</code> statement in a single continuous\nquery to combine multiple\n<a href=\"https://docs.cloud.google.com/bigquery/docs/window-aggregations\"><code>TUMBLE</code> aggregation outputs</a>, even when\nthe grouping keys or aggregate functions are different.</p>\n<p>Both of these features are in <a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>.</p>\n",
+      "text": "You can now use stream-to-table joins in continuous queries to analyze data from live event streams against slowly changing dimension tables without building lookup caches or restarting queries when data changes. Additionally, you can now use the UNION ALL statement in a single continuous query to combine multiple TUMBLE aggregation outputs, even when the grouping keys or aggregate functions are different. Both of these features are in Preview."
+    },
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_09_2026_1",
+      "date": "December 09, 2026",
+      "updated": "2026-12-09T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_09_2026",
+      "type": "Feature",
+      "html": "\n<p><a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/fpe_functions\">Format-preserving encryption (FPE) functions</a>\nare now available in BigQuery. These functions enable you to encrypt and decrypt\ndata while preserving its original format, which is particularly useful for\nstructured data such as credit card numbers, Social Security numbers (SSNs), and\ncustomer IDs. For more information, see <a href=\"https://docs.cloud.google.com/bigquery/docs/fpe-concepts\">FPE concepts</a>.</p>\n<p>The FPE functions are\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>\n",
+      "text": "Format-preserving encryption (FPE) functions are now available in BigQuery. These functions enable you to encrypt and decrypt data while preserving its original format, which is particularly useful for structured data such as credit card numbers, Social Security numbers (SSNs), and customer IDs. For more information, see FPE concepts. The FPE functions are generally available (GA)."
+    },
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_09_2026_2",
+      "date": "December 09, 2026",
+      "updated": "2026-12-09T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_09_2026",
+      "type": "Feature",
+      "html": "\n<p><a href=\"https://docs.cloud.google.com/bigquery/docs/reservations-assignments#conditional-assignments\">Conditional reservation assignments and assignment\nprecedence</a>\nare in <a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>. You\ncan route queries to dedicated or shared reservations by using Common\nExpression Language (CEL) conditions on job labels or job IDs, and use numeric\nprecedence to control which assignment applies when multiple rules match.</p>\n",
+      "text": "Conditional reservation assignments and assignment precedence are in Preview. You can route queries to dedicated or shared reservations by using Common Expression Language (CEL) conditions on job labels or job IDs, and use numeric precedence to control which assignment applies when multiple rules match."
+    },
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_09_2026_3",
+      "date": "December 09, 2026",
+      "updated": "2026-12-09T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_09_2026",
+      "type": "Feature",
+      "html": "\n<p>You can pass <code>BYTES</code> values to the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/aggregate_functions#bit_and\"><code>BIT_AND</code></a>,\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/aggregate_functions#bit_or\"><code>BIT_OR</code></a>, and\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/aggregate_functions#bit_xor\"><code>BIT_XOR</code></a>\nbitwise aggregate functions. This feature is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
+      "text": "You can pass BYTES values to the BIT_AND, BIT_OR, and BIT_XOR bitwise aggregate functions. This feature is generally available (GA)."
+    },
     {
       "id": "tag_google.com,2016_bigquery-release-notes_December_07_2026_0",
       "date": "December 07, 2026",
@@ -631,15 +667,6 @@
       "type": "Feature",
       "html": "\n<p>Lakehouse now supports change data capture (CDC)\ningestion from Delta Lake and Apache Iceberg tables\n(<a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>).</p>\n<p>You can now synchronize CDC transaction logs (inserts, updates, deletes) from\nDelta Lake and Apache Iceberg tables into Lakehouse\nApache Iceberg tables using Dataflow batch jobs (for Delta Lake)\nor batch and streaming jobs (for Apache Iceberg). For more information, see\n<a href=\"https://docs.cloud.google.com/lakehouse/docs/migrate-delta-lake-cdc\">Migrate Delta Lake CDC data into Lakehouse using\nDataflow</a> and\n<a href=\"https://docs.cloud.google.com/lakehouse/docs/migrate-iceberg-cdc\">Migrate Apache Iceberg CDC data into Lakehouse using\nDataflow</a>.</p>",
       "text": "Lakehouse now supports change data capture (CDC) ingestion from Delta Lake and Apache Iceberg tables (Preview). You can now synchronize CDC transaction logs (inserts, updates, deletes) from Delta Lake and Apache Iceberg tables into Lakehouse Apache Iceberg tables using Dataflow batch jobs (for Delta Lake) or batch and streaming jobs (for Apache Iceberg). For more information, see Migrate Delta Lake CDC data into Lakehouse using Dataflow and Migrate Apache Iceberg CDC data into Lakehouse using Dataflow."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_07_2026_0",
-      "date": "October 07, 2026",
-      "updated": "2026-10-07T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_07_2026",
-      "type": "Feature",
-      "html": "\n<p>BigQuery offers <a href=\"https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/\"><code>TimesFM 3.0</code></a>,\na built-in time series forecasting model that implements Google Research's open\nsource TimesFM model. You can use <code>TimesFM 3.0</code> with the following functions:</p>\n<ul>\n<li>Use\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-forecast\"><code>AI.FORECAST</code></a>\nto perform time series forecasting. In addition to univariate forecasting,\nyou can now perform multivariate forecasting that predicts values for\nmultiple time series based on historical values and additional covariates.</li>\n<li>Use\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-evaluate\"><code>AI.EVALUATE</code></a>\nto perform univariate time series evaluation.</li>\n<li>Use\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-detect-anomalies\"><code>AI.DETECT_ANOMALIES</code></a>\nto perform univariate time series anomaly detection.</li>\n</ul>\n<p><a href=\"https://docs.cloud.google.com/bigquery/docs/conversational-analytics#bigquery-ml-support\">Conversational analytics in BigQuery</a>\nalso supports using <code>TimesFM 3.0</code> with these functions.</p>\n<p>To try using the <code>TimesFM 3.0</code> model for multivariate forecasting with the\n<code>AI.FORECAST</code> function, see\n<a href=\"https://docs.cloud.google.com/bigquery/docs/timesfm-multivariate-single-time-series-forecasting-tutorial\">Forecast a single time series with a TimesFM multivariate model</a>\nand\n<a href=\"https://docs.cloud.google.com/bigquery/docs/timesfm-multivariate-multi-time-series-forecasting-tutorial\">Forecast multiple time series with a TimesFM multivariate model</a>.</p>\n<p>The <code>TimesFM 3.0</code> model is in <a href=\"https://cloud.google.com/products/#product-launch-stages\">Preview</a>.</p>",
-      "text": "BigQuery offers TimesFM 3.0, a built-in time series forecasting model that implements Google Research's open source TimesFM model. You can use TimesFM 3.0 with the following functions: Use AI.FORECAST to perform time series forecasting. In addition to univariate forecasting, you can now perform multivariate forecasting that predicts values for multiple time series based on historical values and additional covariates. Use AI.EVALUATE to perform univariate time series evaluation. Use AI.DETECT_ANOMALIES to perform univariate time series anomaly detection. Conversational analytics in BigQuery also supports using TimesFM 3.0 with these functions. To try using the TimesFM 3.0 model for multivariate forecasting with the AI.FORECAST function, see Forecast a single time series with a TimesFM multivariate model and Forecast multiple time series with a TimesFM multivariate model. The TimesFM 3.0 model is in Preview."
     }
   ]
 }
