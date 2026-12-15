@@ -1,7 +1,34 @@
 {
   "status": "success",
-  "last_fetched": 1797249671.212094,
+  "last_fetched": 1797341850.3012772,
   "updates": [
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_14_2026_0",
+      "date": "December 14, 2026",
+      "updated": "2026-12-14T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_14_2026",
+      "type": "Feature",
+      "html": "\n<p>The BigQuery\n<a href=\"https://docs.cloud.google.com/bigquery/docs/pipeline-connection-page\"><strong>Pipelines &amp; Connections</strong> page</a>\nis generally available\n(<a href=\"https://cloud.google.com/products#product-launch-stages\">GA</a>).\nThis unified page permanently replaces the separate <strong>Data transfers</strong>,\n<strong>Scheduling</strong>, and <strong>Scheduled queries</strong> pages in the navigation menu to\nprovide a centralized location for managing and monitoring your data\nintegration assets.</p>\n",
+      "text": "The BigQuery Pipelines & Connections page is generally available (GA). This unified page permanently replaces the separate Data transfers, Scheduling, and Scheduled queries pages in the navigation menu to provide a centralized location for managing and monitoring your data integration assets."
+    },
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_14_2026_1",
+      "date": "December 14, 2026",
+      "updated": "2026-12-14T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_14_2026",
+      "type": "Feature",
+      "html": "\n<p>You can now <a href=\"https://docs.cloud.google.com/bigquery/docs/pipeline-property-graphs\">create pipeline property graphs</a>\nto model relational tables and views as graph nodes and edges.\nThis feature is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>\n",
+      "text": "You can now create pipeline property graphs to model relational tables and views as graph nodes and edges. This feature is generally available (GA)."
+    },
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_14_2026_2",
+      "date": "December 14, 2026",
+      "updated": "2026-12-14T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_14_2026",
+      "type": "Feature",
+      "html": "\n<p><a href=\"https://docs.cloud.google.com/bigquery/docs/custom-constraints\">Custom constraints</a> for BigQuery\nroutines, models, row access policies, and data policies are\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.\nData policy custom constraints are supported only in the v1 API.</p>",
+      "text": "Custom constraints for BigQuery routines, models, row access policies, and data policies are generally available. Data policy custom constraints are supported only in the v1 API."
+    },
     {
       "id": "tag_google.com,2016_bigquery-release-notes_December_10_2026_0",
       "date": "December 10, 2026",
@@ -658,15 +685,6 @@
       "type": "Feature",
       "html": "\n<p>BigQuery <a href=\"https://docs.cloud.google.com/bigquery/docs/generative-ai-overview#locations\">generative AI functions</a>\nnow support the <code>gemini-4-argon</code> model. This model is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.</p>",
       "text": "BigQuery generative AI functions now support the gemini-4-argon model. This model is generally available."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_12_2026_0",
-      "date": "October 12, 2026",
-      "updated": "2026-10-12T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_12_2026",
-      "type": "Feature",
-      "html": "\n<p>Incremental data transfers for the BigQuery Data Transfer Service for\n<a href=\"https://docs.cloud.google.com/bigquery/docs/postgresql-transfer-intro#full-incremental-transfers\">PostgreSQL</a>\nand\n<a href=\"https://docs.cloud.google.com/bigquery/docs/servicenow-transfer#full_or_incremental_transfers\">ServiceNow</a>\nare now\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
-      "text": "Incremental data transfers for the BigQuery Data Transfer Service for PostgreSQL and ServiceNow are now generally available (GA)."
     }
   ]
 }
