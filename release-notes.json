@@ -1,7 +1,25 @@
 {
   "status": "success",
-  "last_fetched": 1797341850.3012772,
+  "last_fetched": 1797409104.5393226,
   "updates": [
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_15_2026_0",
+      "date": "December 15, 2026",
+      "updated": "2026-12-15T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_15_2026",
+      "type": "Change",
+      "html": "\n<p>In\n<a href=\"https://docs.cloud.google.com/bigquery/docs/bigquery-web-ui#studio-overview\">BigQuery Studio</a>,\nthe <strong>Classic Explorer</strong> tab has been restored in place of the <strong>Data</strong> tab in\nthe left pane, and the <strong>Add data</strong> button has been moved back to the\n<strong>Explorer</strong> tab.</p>\n",
+      "text": "In BigQuery Studio, the Classic Explorer tab has been restored in place of the Data tab in the left pane, and the Add data button has been moved back to the Explorer tab."
+    },
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_15_2026_1",
+      "date": "December 15, 2026",
+      "updated": "2026-12-15T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_15_2026",
+      "type": "Feature",
+      "html": "\n<p>You can upgrade the edition of your BigQuery\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reservations-tasks#upgrade_the_edition\">commitments and reservations</a>\nin place without having to delete and recreate them.</p>\n<p>This feature is in <a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>.</p>",
+      "text": "You can upgrade the edition of your BigQuery commitments and reservations in place without having to delete and recreate them. This feature is in Preview."
+    },
     {
       "id": "tag_google.com,2016_bigquery-release-notes_December_14_2026_0",
       "date": "December 14, 2026",
@@ -667,24 +685,6 @@
       "type": "Feature",
       "html": "\n<p>The\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-agg\"><code>AI.AGG</code> function</a>\nnow supports the <code>output_schema</code> argument, which lets you specify the schema\nof the function output as a comma-separated list of fields. This feature is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
       "text": "The AI.AGG function now supports the output_schema argument, which lets you specify the schema of the function output as a comma-separated list of fields. This feature is generally available (GA)."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_13_2026_0",
-      "date": "October 13, 2026",
-      "updated": "2026-10-13T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_13_2026",
-      "type": "Feature",
-      "html": "\n<p>The\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-agg\"><code>AI.AGG</code> function</a>\nis\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA). You can use this function to semantically aggregate unstructured input\ndata based on natural language instructions.</p>\n",
-      "text": "The AI.AGG function is generally available (GA). You can use this function to semantically aggregate unstructured input data based on natural language instructions."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_13_2026_1",
-      "date": "October 13, 2026",
-      "updated": "2026-10-13T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_13_2026",
-      "type": "Feature",
-      "html": "\n<p>BigQuery <a href=\"https://docs.cloud.google.com/bigquery/docs/generative-ai-overview#locations\">generative AI functions</a>\nnow support the <code>gemini-4-argon</code> model. This model is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.</p>",
-      "text": "BigQuery generative AI functions now support the gemini-4-argon model. This model is generally available."
     }
   ]
 }
