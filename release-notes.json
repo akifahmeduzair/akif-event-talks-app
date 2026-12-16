@@ -1,7 +1,16 @@
 {
   "status": "success",
-  "last_fetched": 1797409104.5393226,
+  "last_fetched": 1797453685.7483852,
   "updates": [
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_16_2026_0",
+      "date": "December 16, 2026",
+      "updated": "2026-12-16T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_16_2026",
+      "type": "Feature",
+      "html": "\n<p>You can now use the single query syntax when you call the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/search_functions#vector_search\"><code>VECTOR_SEARCH</code> function</a>\nto improve query performance when you search for a single vector. This feature\nis\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
+      "text": "You can now use the single query syntax when you call the VECTOR_SEARCH function to improve query performance when you search for a single vector. This feature is generally available (GA)."
+    },
     {
       "id": "tag_google.com,2016_bigquery-release-notes_December_15_2026_0",
       "date": "December 15, 2026",
@@ -640,51 +649,6 @@
       "type": "Feature",
       "html": "\n<p>You can <a href=\"https://docs.cloud.google.com/bigquery/docs/create-conversations/#export-answer\">export a conversational analytics agent's answer</a>,\nincluding text, visualizations, tables, and citations, to a PDF or CSV file.\nThis feature is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
       "text": "You can export a conversational analytics agent's answer, including text, visualizations, tables, and citations, to a PDF or CSV file. This feature is generally available (GA)."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_14_2026_0",
-      "date": "October 14, 2026",
-      "updated": "2026-10-14T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_14_2026",
-      "type": "Feature",
-      "html": "\n<p>The Apache Hive catalog endpoint in the Lakehouse runtime catalog is now\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a> (GA).\nThis integration lets you use the metastore as a serverless, central metadata\nlayer, enabling seamless data sharing and unified querying across Apache Spark,\nApache Hive, and BigQuery.</p>\n<p>For more information, see <a href=\"https://docs.cloud.google.com/lakehouse/docs/about-spark-hive-metastore\">About the Hive catalog\nendpoint</a> and <a href=\"https://docs.cloud.google.com/lakehouse/docs/use-spark-hive-metastore\">Set up Spark and Hive\nwith the Lakehouse runtime\ncatalog</a>.</p>\n",
-      "text": "The Apache Hive catalog endpoint in the Lakehouse runtime catalog is now generally available (GA). This integration lets you use the metastore as a serverless, central metadata layer, enabling seamless data sharing and unified querying across Apache Spark, Apache Hive, and BigQuery. For more information, see About the Hive catalog endpoint and Set up Spark and Hive with the Lakehouse runtime catalog."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_14_2026_1",
-      "date": "October 14, 2026",
-      "updated": "2026-10-14T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_14_2026",
-      "type": "Feature",
-      "html": "\n<p>Metadata migration from Dataproc Metastore to Lakehouse is now <a href=\"https://cloud.google.com/products#product-launch-stages\">generally\navailable</a> (GA). You\ncan perform a one-time backfill migration or dry run to migrate metadata from a\nDataproc Metastore service to an Apache Iceberg REST catalog endpoint or a Hive\ncatalog endpoint using the Google Cloud console, the gcloud CLI, or the REST\nAPI.</p>\n<p>For more information, see <a href=\"https://docs.cloud.google.com/lakehouse/docs/migrate-dataproc-metastore\">Migrate metadata from Dataproc Metastore to\nLakehouse</a>.</p>\n",
-      "text": "Metadata migration from Dataproc Metastore to Lakehouse is now generally available (GA). You can perform a one-time backfill migration or dry run to migrate metadata from a Dataproc Metastore service to an Apache Iceberg REST catalog endpoint or a Hive catalog endpoint using the Google Cloud console, the gcloud CLI, or the REST API. For more information, see Migrate metadata from Dataproc Metastore to Lakehouse."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_14_2026_2",
-      "date": "October 14, 2026",
-      "updated": "2026-10-14T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_14_2026",
-      "type": "Feature",
-      "html": "\n<p>Conversational analytics now lets you\n<a href=\"https://docs.cloud.google.com/bigquery/docs/create-conversations#converse_with_a_data_source_using_the_agents_page\">create a conversation</a>\nwith all of the data sources in multiple projects, or create a conversation\nwith a <a href=\"https://docs.cloud.google.com/bigquery/docs/create-conversations#datasets\">dataset</a>. These features\nare\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>\n",
-      "text": "Conversational analytics now lets you create a conversation with all of the data sources in multiple projects, or create a conversation with a dataset. These features are generally available (GA)."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_14_2026_3",
-      "date": "October 14, 2026",
-      "updated": "2026-10-14T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_14_2026",
-      "type": "Feature",
-      "html": "\n<p>You can publish a <a href=\"https://docs.cloud.google.com/bigquery/docs/create-data-agents#publish-agent-gemini-enterprise\">BigQuery Conversational Analytics agent in Gemini\nEnterprise</a>.\nThis feature is now <a href=\"https://cloud.google.com/products/#product-launch-stages\">generally\navailable</a> (GA).</p>\n",
-      "text": "You can publish a BigQuery Conversational Analytics agent in Gemini Enterprise. This feature is now generally available (GA)."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_14_2026_4",
-      "date": "October 14, 2026",
-      "updated": "2026-10-14T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_14_2026",
-      "type": "Feature",
-      "html": "\n<p>The\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-agg\"><code>AI.AGG</code> function</a>\nnow supports the <code>output_schema</code> argument, which lets you specify the schema\nof the function output as a comma-separated list of fields. This feature is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
-      "text": "The AI.AGG function now supports the output_schema argument, which lets you specify the schema of the function output as a comma-separated list of fields. This feature is generally available (GA)."
     }
   ]
 }
