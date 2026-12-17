@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "last_fetched": 1797453685.7483852,
+  "last_fetched": 1797481249.576903,
   "updates": [
     {
       "id": "tag_google.com,2016_bigquery-release-notes_December_16_2026_0",
@@ -8,8 +8,26 @@
       "updated": "2026-12-16T00:00:00-08:00",
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_16_2026",
       "type": "Feature",
-      "html": "\n<p>You can now use the single query syntax when you call the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/search_functions#vector_search\"><code>VECTOR_SEARCH</code> function</a>\nto improve query performance when you search for a single vector. This feature\nis\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
+      "html": "\n<p>You can use the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/create-data-agents#review-agent-recommendations\">recommendation hub</a>\nin the conversational analytics agent editor\nto review and apply system-generated\nrecommendations to improve your data agent's accuracy and\ncoverage. Recommendations can improve your agent's instructions,\nknowledge sources, verified queries, and glossary terms.</p>\n<p>This feature is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>\n",
+      "text": "You can use the recommendation hub in the conversational analytics agent editor to review and apply system-generated recommendations to improve your data agent's accuracy and coverage. Recommendations can improve your agent's instructions, knowledge sources, verified queries, and glossary terms. This feature is generally available (GA)."
+    },
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_16_2026_1",
+      "date": "December 16, 2026",
+      "updated": "2026-12-16T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_16_2026",
+      "type": "Feature",
+      "html": "\n<p>You can now use the single query syntax when you call the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/search_functions#vector_search\"><code>VECTOR_SEARCH</code> function</a>\nto improve query performance when you search for a single vector. This feature\nis\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>\n",
       "text": "You can now use the single query syntax when you call the VECTOR_SEARCH function to improve query performance when you search for a single vector. This feature is generally available (GA)."
+    },
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_16_2026_2",
+      "date": "December 16, 2026",
+      "updated": "2026-12-16T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_16_2026",
+      "type": "Feature",
+      "html": "\n<p><a href=\"https://docs.cloud.google.com/bigquery/docs/conversational-analytics\">Conversational analytics</a>\nnow supports the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-metrics\"><code>ML.METRICS</code> function</a>\nto compute evaluation metrics for machine learning classification or regression\ntasks on any table or query that contains actual and predicted values. This\nfunction is in\n<a href=\"https://cloud.google.com/products#product-launch-stages\">Preview</a>.</p>",
+      "text": "Conversational analytics now supports the ML.METRICS function to compute evaluation metrics for machine learning classification or regression tasks on any table or query that contains actual and predicted values. This function is in Preview."
     },
     {
       "id": "tag_google.com,2016_bigquery-release-notes_December_15_2026_0",
