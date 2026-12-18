@@ -1,7 +1,16 @@
 {
   "status": "success",
-  "last_fetched": 1797594803.3547816,
+  "last_fetched": 1797614161.1127756,
   "updates": [
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_18_2026_0",
+      "date": "December 18, 2026",
+      "updated": "2026-12-18T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_18_2026",
+      "type": "Announcement",
+      "html": "\n<p>Data lineage reporting in Knowledge Catalog for BigQuery pipelines, announced on\n<a href=\"https://docs.cloud.google.com/bigquery/docs/release-notes#November_12_2026\">November 12, 2026</a>,\nis disabled by default. To enable data lineage reporting for a pipeline, set the\n<code>lineage.enabled</code> property to <code>true</code> in the <code>workflow_settings.yaml</code> file. For\nprerequisites and setup steps, see\n<a href=\"https://docs.cloud.google.com/bigquery/docs/manage-pipelines#enable-data-lineage\">Enable data lineage</a>.</p>",
+      "text": "Data lineage reporting in Knowledge Catalog for BigQuery pipelines, announced on November 12, 2026, is disabled by default. To enable data lineage reporting for a pipeline, set the lineage.enabled property to true in the workflow_settings.yaml file. For prerequisites and setup steps, see Enable data lineage."
+    },
     {
       "id": "tag_google.com,2016_bigquery-release-notes_December_17_2026_0",
       "date": "December 17, 2026",
@@ -640,15 +649,6 @@
       "type": "Feature",
       "html": "\n<p>The\n<a href=\"https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-chunk-document\"><code>AI.CHUNK_DOCUMENT</code> function</a>\nis a table-valued function that splits\nunstructured documents into semantically coherent text chunks\noptimized for vector embeddings and Retrieval-Augmented Generation (RAG)\nworkflows.</p>\n<p>This function is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>\n(GA).</p>",
       "text": "The AI.CHUNK_DOCUMENT function is a table-valued function that splits unstructured documents into semantically coherent text chunks optimized for vector embeddings and Retrieval-Augmented Generation (RAG) workflows. This function is generally available (GA)."
-    },
-    {
-      "id": "tag_google.com,2016_bigquery-release-notes_October_16_2026_0",
-      "date": "October 16, 2026",
-      "updated": "2026-10-16T00:00:00-07:00",
-      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#October_16_2026",
-      "type": "Feature",
-      "html": "\n<p><a href=\"https://docs.cloud.google.com/bigquery/docs/conversational-analytics\">Conversational analytics in BigQuery</a>\nis now available in the following locations:</p>\n<ul>\n<li><code>northamerica-northeast1</code> (Montréal)</li>\n<li><code>northamerica-northeast2</code> (Toronto)</li>\n</ul>\n<p>For more information, see\n<a href=\"https://docs.cloud.google.com/bigquery/docs/conversational-analytics#locations\">Locations</a>.</p>",
-      "text": "Conversational analytics in BigQuery is now available in the following locations: northamerica-northeast1 (Montréal) northamerica-northeast2 (Toronto) For more information, see Locations."
     }
   ]
 }
