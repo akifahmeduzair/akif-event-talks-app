@@ -1,9 +1,18 @@
 {
   "status": "success",
-  "last_fetched": 1797629414.655064,
+  "last_fetched": 1797651365.522902,
   "updates": [
     {
       "id": "tag_google.com,2016_bigquery-release-notes_December_18_2026_0",
+      "date": "December 18, 2026",
+      "updated": "2026-12-18T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_18_2026",
+      "type": "Feature",
+      "html": "\n<p>BigQuery <a href=\"https://docs.cloud.google.com/bigquery/docs/generative-ai-overview#locations\">generative AI functions</a>\nnow support the <code>gemini-helium</code> model. This model is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.</p>\n",
+      "text": "BigQuery generative AI functions now support the gemini-helium model. This model is generally available."
+    },
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_December_18_2026_1",
       "date": "December 18, 2026",
       "updated": "2026-12-18T00:00:00-08:00",
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#December_18_2026",
