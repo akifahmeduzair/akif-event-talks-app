@@ -1,6 +1,6 @@
 {
   "status": "success",
-  "last_fetched": 1797946367.1739857,
+  "last_fetched": 1797979301.5328996,
   "updates": [
     {
       "id": "tag_google.com,2016_bigquery-release-notes_December_18_2026_0",
@@ -296,8 +296,17 @@
       "updated": "2026-11-19T00:00:00-08:00",
       "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_19_2026",
       "type": "Security",
-      "html": "\n<p>A path traversal vulnerability in workspace directory handling and Git\nintegration was discovered in Dataform, BigQuery Studio, and Colab Enterprise.\nFor more information, see the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/security-bulletins#gcp-2026-084\">GCP-2026-084</a>\nsecurity bulletin.</p>",
+      "html": "\n<p>A path traversal vulnerability in workspace directory handling and Git\nintegration was discovered in Dataform, BigQuery Studio, and Colab Enterprise.\nFor more information, see the\n<a href=\"https://docs.cloud.google.com/bigquery/docs/security-bulletins#gcp-2026-084\">GCP-2026-084</a>\nsecurity bulletin.</p>\n",
       "text": "A path traversal vulnerability in workspace directory handling and Git integration was discovered in Dataform, BigQuery Studio, and Colab Enterprise. For more information, see the GCP-2026-084 security bulletin."
+    },
+    {
+      "id": "tag_google.com,2016_bigquery-release-notes_November_19_2026_4",
+      "date": "November 19, 2026",
+      "updated": "2026-11-19T00:00:00-08:00",
+      "link": "https://docs.cloud.google.com/bigquery/docs/release-notes#November_19_2026",
+      "type": "Feature",
+      "html": "\n<p>BigQuery <a href=\"https://docs.cloud.google.com/bigquery/docs/generative-ai-overview#locations\">generative AI functions</a>\nnow support the <code>gemini-4-neon</code> model. This model is\n<a href=\"https://cloud.google.com/products#product-launch-stages\">generally available</a>.</p>",
+      "text": "BigQuery generative AI functions now support the gemini-4-neon model. This model is generally available."
     },
     {
       "id": "tag_google.com,2016_bigquery-release-notes_November_18_2026_0",
